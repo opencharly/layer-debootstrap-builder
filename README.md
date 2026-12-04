@@ -53,7 +53,7 @@ in the dpkg database (`debootstrap`, `qemu-img`, `parted`, `grub-install`,
 
 - `charly.yml` — the `debootstrap-builder:` candy entity (the `package:` list and
   the `check:` assertions).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
